@@ -1,12 +1,12 @@
 # Skybound Familiars
 
-![Skybound Familiars](01-banner.png)
+![Skybound Familiars](19-banner.png)
 
 **Download the beta in [Releases](../../releases).** Take the `.jar` file.
 
-*Called "Familiers" in the game. / Le mod s'appelle "Familiers" dans le jeu.*
+*Called "Familiers" in the game. / Le mod s'appelle "Familiers" dans le jeu. [Version française plus bas](#version-française).*
 
-A small companion flies by your side. It follows you, looks around, falls asleep when you stop, and puts on a show when you ask for it.
+A small companion stays by your side. It gathers speed when you run, brakes when you stop, sits down, yawns, falls asleep, and puts on a show when you ask for it.
 
 Familiers is purely cosmetic: no powers, no damage, no sounds and no advantage over other players.
 
@@ -14,65 +14,71 @@ Familiers is purely cosmetic: no powers, no damage, no sounds and no advantage o
 
 ## What it adds
 
-- **62 familiars** in six rarities, from Common to Secret. All of them are free and available from the start.
-- **A different show for each one.** The Star Octopus crushes a moon, the Time Sphinx turns back time, and the Raccoon opens a giant treasure chest.
-- **30 animated capes** with cloth that moves in the wind when you run.
-- **15 pairs of wings** that beat when you jump and fold when you walk.
-- **17 effects** around you, plus a mode that matches your cape.
-- **Your own colours** for capes, wings and effects.
+- **104 familiars**, from a small fox to a star-forging crab. All of them are free, and you unlock them simply by playing.
+- **Its own show and its own small gesture for each one.** Shows start only when you press the key.
+- **Familiars that move like living things**: momentum, leaning in turns, landing, sitting, sleeping and waking up. Ten characters change how they behave.
+- **58 animated capes**, **47 pairs of wings** and **54 effects** around you.
+- **37 footstep trails** and **12 kinds of small objects** that circle around you.
+- **A wardrobe** for 40 outfits, with codes you can send to a friend.
+- **Talents, fusions, goals and six seasonal events** with cosmetic gifts.
+- **Four graphics profiles and an automatic mode**, plus a key that hides everything.
 
 ## How to use it
 
 | Key (US keyboard) | Action |
 |---|---|
-| `,` | Choose a familiar |
-| `.` | Start or stop its show |
+| `,` | Familiars, trails, objects around you, wardrobe and talents |
+| `.` | Start or stop the show |
 | `N` | Capes, wings and effects |
+| `J` | Look at a friend's familiar |
+| `B` | Hide or show every cosmetic |
+| Hold `G` | Quick action wheel |
 | Arrow keys | Move the familiar on your screen |
 
-Every key can be changed in **Options > Familiars...**
+Every key can be changed in **Options > Familiers...**
 
 A show goes on until you move. Commands work too: `/familiar fox`, `/familiar name Rex`, `/familiar size 0.8`, `/familiar none`.
 
 ## Installation
 
 1. Install Fabric Loader for Minecraft 26.3.
-2. Put **Fabric API** and this mod in your `mods` folder.
+2. Put **Fabric API** and this mod in your `mods` folder. Remove the older Familiers file if you have one.
 
 ## Multiplayer
 
-The mod works on your side only, so you can use it on any server that allows client mods. Please check the rules of the server first.
+You can use the mod on any server that allows client mods. Please check the rules of the server first.
 
-Other players see your cape and wings only if they have the mod too and the world or server also runs it. In that case, your look is sent to that world or server so it can be shown to them. The mod does not send your look anywhere else. Familiars and effects are visible only to you.
+Other players see your cape, wings, effect and familiar only if they have the mod too and the world or server also runs it. In that case, your look is sent to that world or server so it can be shown to them, along with the list of your familiars unless you turn that off. The mod does not send it anywhere else. Trails, objects around you and familiar accessories are visible only to you.
 
 ## Screenshots
 
-Taken in the game with version 14; the beta is version 15.
+![How familiars move](26-movement.png)
 
-![Star Octopus](02-star-octopus.png)
+![Star Octopus show](22-star-octopus-show.png)
 
-![Time Sphinx](03-time-sphinx.png)
+![Storm Raven show](23-storm-raven-show.png)
 
-![Cerberus](05-cerberus.png)
+![Star-Forge Crab show](24-star-forge-crab-show.png)
 
-![Familiars menu](08-familiars-menu.png)
+![Familiars menu](20-pets-menu.png)
 
-![Stained glass wings](10-stained-glass-wings.png)
+![Capes menu](21-capes-menu.png)
 
-![Star Forge Crab](12-star-forge-crab.png)
+![Peacock wings](25-peacock-wings.png)
 
 ## Planned updates
 
 No dates yet, and plans can change:
 
-- Support for newer Minecraft versions
-- More familiars and more shows
+- Better models for the plainest familiars
+- More familiars and more effects
 - Fixes and smoother performance, based on your reports
 
 ## Good to know
 
-- The mod was tested in the real game with Fabric API alone. If something looks wrong with shaders or another mod, please report it with a screenshot.
-- **Made with AI:** the code, the models, the textures and this page were created with an AI assistant (Claude), directed by the author. The banner and the icon are illustrations made from the mod's own models. The other images are unedited screenshots from the game.
+- The mod was tested in the real game with Fabric API, and partly with Sodium, Iris and the Photon shader. Other shaders, dedicated servers and weak computers were not tested. If something looks wrong, please report it with a screenshot.
+- Without the mod on the server, the dates of the events come from your computer.
+- **Made with AI:** the code, the models, the textures and this page were created with an AI assistant (Claude), directed by the author. The banner and the icon are illustrations made from the mod's own models. The other images are screenshots from the game; captions were added to the movement picture.
 
 All rights reserved. Please share the link to this page instead of uploading the file elsewhere.
 
@@ -82,7 +88,7 @@ Not an official Minecraft product. Not approved by or associated with Mojang or 
 
 # Version française
 
-Un petit compagnon vole à côté de toi. Il te suit, regarde autour de lui, s'endort quand tu t'arrêtes et fait son numéro quand tu le demandes.
+Un petit compagnon reste à côté de toi. Il prend son élan quand tu cours, freine quand tu t'arrêtes, s'assoit, bâille, s'endort et fait son numéro quand tu le demandes.
 
 Le mod est seulement décoratif : pas de pouvoir, pas de dégâts, pas de son et aucun avantage sur les autres joueurs.
 
@@ -90,20 +96,25 @@ Le mod est seulement décoratif : pas de pouvoir, pas de dégâts, pas de son et
 
 ## Ce qu'il ajoute
 
-- **62 familiers** en six raretés, de Commun à Secret. Ils sont tous gratuits et disponibles dès le départ.
-- **Un numéro différent pour chacun.** La Pieuvre des étoiles écrase une lune, le Sphinx du temps remonte le temps et le Raton laveur ouvre un coffre géant.
-- **30 capes animées**, avec un tissu qui flotte quand tu cours.
-- **15 paires d'ailes** qui battent quand tu sautes et se replient quand tu marches.
-- **17 effets** autour de toi, plus un mode assorti à ta cape.
-- **Tes propres couleurs** pour les capes, les ailes et les effets.
+- **104 familiers**, du petit renard au crabe qui forge des étoiles. Ils sont tous gratuits et se débloquent simplement en jouant.
+- **Un numéro et un petit geste propres à chacun.** Un numéro se lance seulement avec la touche.
+- **Des familiers qui bougent comme des êtres vivants** : élan, virages, atterrissage, position assise, sommeil et réveil. Dix caractères changent leur façon d'être.
+- **58 capes animées**, **47 paires d'ailes** et **54 effets** autour de toi.
+- **37 traînées de pas** et **12 sortes de petits objets** qui tournent autour de toi.
+- **Un dressing** de 40 tenues, avec des codes à envoyer à un ami.
+- **Des talents, des fusions, des objectifs et six événements** dans l'année, avec des cadeaux décoratifs.
+- **Quatre profils graphiques et un mode automatique**, plus une touche qui cache tout.
 
 ## Comment l'utiliser
 
 | Touche (clavier français) | Action |
 |---|---|
-| `;` | Choisir un familier |
-| `:` | Lancer ou arrêter son numéro |
+| `;` | Familiers, traînées, objets autour de toi, dressing et talents |
+| `:` | Lancer ou arrêter le numéro |
 | `N` | Capes, ailes et effets |
+| `J` | Regarder le familier d'un ami |
+| `B` | Cacher ou revoir tous les cosmétiques |
+| `G` (maintenir) | Roue d'actions rapides |
 | Flèches | Déplacer le familier sur l'écran |
 
 Toutes les touches se changent dans **Options > Familiers...**
@@ -113,25 +124,26 @@ Le numéro continue jusqu'à ce que tu bouges. Il y a aussi des commandes : `/fa
 ## Installation
 
 1. Installe Fabric Loader pour Minecraft 26.3.
-2. Mets **Fabric API** et ce mod dans ton dossier `mods`.
+2. Mets **Fabric API** et ce mod dans ton dossier `mods`. Retire l'ancien fichier Familiers si tu en as un.
 
 ## Multijoueur
 
-Le mod fonctionne seulement de ton côté, donc tu peux l'utiliser sur les serveurs qui autorisent les mods client. Vérifie d'abord leurs règles.
+Tu peux utiliser le mod sur les serveurs qui autorisent les mods client. Vérifie d'abord leurs règles.
 
-Les autres joueurs voient ta cape et tes ailes seulement s'ils ont aussi le mod et si le monde ou le serveur l'a également. Dans ce cas, ton look est envoyé à ce monde ou à ce serveur pour leur être montré. Il n'est envoyé nulle part ailleurs. Toi seul vois tes familiers et tes effets.
+Les autres joueurs voient ta cape, tes ailes, ton effet et ton familier seulement s'ils ont aussi le mod et si le monde ou le serveur l'a également. Dans ce cas, ton look est envoyé à ce monde ou à ce serveur pour leur être montré, avec la liste de tes familiers sauf si tu la caches. Rien n'est envoyé ailleurs. Toi seul vois tes traînées, les objets autour de toi et les accessoires de ton familier.
 
 ## Mises à jour prévues
 
 Pas encore de date, et le programme peut changer :
 
-- Des versions plus récentes de Minecraft
-- D'autres familiers et d'autres numéros
+- De plus beaux modèles pour les familiers les plus simples
+- D'autres familiers et d'autres effets
 - Des corrections et un jeu plus fluide, grâce à tes retours
 
 ## Bon à savoir
 
-- Le mod a été testé dans le vrai jeu avec Fabric API seul. Si quelque chose s'affiche mal avec des shaders ou un autre mod, signale-le avec une capture.
-- **Fait avec une IA :** le code, les modèles, les textures et cette page ont été créés avec un assistant IA (Claude), dirigé par l'auteur. La bannière et l'icône sont des illustrations faites avec les modèles du mod. Les autres images sont des captures du jeu non retouchées.
+- Le mod a été testé dans le vrai jeu avec Fabric API, et en partie avec Sodium, Iris et le shader Photon. Les autres shaders, les serveurs séparés et les PC peu puissants n'ont pas été testés. Si quelque chose s'affiche mal, signale-le avec une capture.
+- Sans le mod sur le serveur, les dates des événements viennent de ton PC.
+- **Fait avec une IA :** le code, les modèles, les textures et cette page ont été créés avec un assistant IA (Claude), dirigé par l'auteur. La bannière et l'icône sont des illustrations faites avec les modèles du mod. Les autres images sont des captures du jeu ; des légendes ont été ajoutées à celle des mouvements.
 
 Ce n'est pas un produit officiel Minecraft. Il n'est ni approuvé par Mojang ou Microsoft, ni associé à eux.
